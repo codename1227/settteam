@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>작업후기 - sett TEAM</title>
+    <meta name="description" content="세트팀 실제 고객님들의 솔직한 이용 후기입니다.">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/board.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">sett<span class="text-red">TEAM</span></a>
+            <ul class="nav-links">
+                <li><a href="lecturers.html">강사라인업</a></li>
+                <li><a href="prices.html">가격표</a></li>
+                <li><a href="certifications.html">작업인증</a></li>
+                <li><a href="reviews.html" class="active">작업후기</a></li>
+                <li><a href="notices.html">공지사항</a></li>
+                <li><a href="index.html#contact">문의하기</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" style="height: 50vh; background-image: url('assets/hero_bg.png');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content text-center">
+            <h1 class="animate-up">작업 후기</h1>
+            <p class="animate-up delay-1">고객님들의 100% 리얼 후기를 만나보세요.</p>
+        </div>
+    </header>
+
+    <!-- Board Section -->
+    <section class="section-padding">
+        <div class="container">
+
+            <!-- Controls -->
+            <div class="board-controls">
+                <div class="search-wrap">
+                    <input type="text" id="searchInput" placeholder="검색어를 입력하세요">
+                    <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <button id="writeBtn" class="btn btn-primary">글쓰기</button>
+            </div>
+
+            <!-- Board List -->
+            <div class="board-list-container">
+                <table class="board-table">
+                    <thead>
+                        <tr>
+                            <th width="80">번호</th>
+                            <th>제목</th>
+                            <th width="120">작성자</th>
+                            <th width="120">날짜</th>
+                            <th width="80">조회</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reviewList">
+                        <!-- JS renders rows here -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination margin-top text-center" id="pagination">
+                <!-- JS renders pagination -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- View Modal -->
+    <div id="viewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="viewTitle">제목</h2>
+                <div class="modal-meta">
+                    <span id="viewAuthor">작성자</span> | <span id="viewDate">날짜</span>
+                </div>
+            </div>
+            <div class="modal-body" id="viewContent">
+                <!-- Content -->
+            </div>
+            <div class="modal-footer">
+                <button id="editBtnModal" class="btn btn-outline">수정</button>
+                <button id="deleteBtnModal" class="btn btn-outline" style="border-color:#555; color:#aaa;">삭제</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Write/Edit Modal -->
+    <div id="writeModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal write-close">&times;</span>
+            <h2 id="formTitle">후기 작성</h2>
+            <form id="reviewForm">
+                <input type="hidden" id="editId">
+                <div class="form-group">
+                    <label>제목</label>
+                    <input type="text" id="postTitle" required placeholder="제목을 입력하세요">
+                </div>
+                <div class="form-group">
+                    <label>작성자</label>
+                    <input type="text" id="postAuthor" required placeholder="닉네임">
+                </div>
+                <div class="form-group">
+                    <label>비밀번호 (수정/삭제용)</label>
+                    <input type="password" id="postPw" required placeholder="4자리 숫자">
+                </div>
+                <div class="form-group">
+                    <label>내용</label>
+                    <textarea id="postContent" required placeholder="작업 후기를 자유롭게 작성해주세요" rows="8"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">등록하기</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">sett<span class="text-red">TEAM</span></div>
+                <p class="copyright">© 2026 sett TEAM. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Kakao Button -->
+    <a href="index.html#contact" class="floating-kakao" title="카카오톡 상담하기">
+        <i class="fa-solid fa-comments"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script src="reviews.js"></script>
+</body>
+
+</html>

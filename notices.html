@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>공지사항 - sett TEAM</title>
+    <meta name="description" content="세트팀 공지사항 및 이벤트 소식을 확인하세요.">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/board.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">sett<span class="text-red">TEAM</span></a>
+            <ul class="nav-links">
+                <li><a href="lecturers.html">강사라인업</a></li>
+                <li><a href="prices.html">가격표</a></li>
+                <li><a href="certifications.html">작업인증</a></li>
+                <li><a href="reviews.html">작업후기</a></li>
+                <li><a href="notices.html" class="active">공지사항</a></li>
+                <li><a href="index.html#contact">문의하기</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero notice-hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content text-center">
+            <h1 class="animate-up">공지사항</h1>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <section class="section-padding">
+        <div class="container notice-layout">
+            <!-- Left Column: Notice Grid -->
+            <div class="notice-grid-area">
+                <div class="grid-3">
+                    <!-- Using grid-3 but responsive will handle it. Image shows 3 cards in a row potentially? Or a list? The image shows a row of cards. grid-3 is good. -->
+
+                    <!-- Notice Item 1 -->
+                    <div class="notice-card-page">
+                        <div class="notice-img-wrap">
+                            <img src="assets/thumb1.png" alt="Notice">
+                        </div>
+                        <div class="notice-content">
+                            <div class="notice-tags">
+                                <span class="tag">공지사항</span>
+                                <span class="tag">All NOTICE</span>
+                            </div>
+                            <h3>롤 2025년 새해 시즌 15 시작</h3>
+                            <p class="date">2025년 1월 09일</p>
+                        </div>
+                    </div>
+
+                    <!-- Notice Item 2 (Updated) -->
+                    <div class="notice-card-page">
+                        <div class="notice-img-wrap">
+                            <img src="assets/thumb2.png" alt="Notice">
+                        </div>
+                        <div class="notice-content">
+                            <div class="notice-tags">
+                                <span class="tag">공지사항</span>
+                                <span class="tag">긴급</span>
+                            </div>
+                            <h3>카카오톡 계정 변경 안내</h3>
+                            <p class="notice-excerpt">
+                                이전에 쓰던 카카오톡 계정에서 부득이하게 계정 변경을 하게 되어서 모든 문의는 사이트 우측 상단에 "문의하기" 클릭 해주시면 자동으로 연결됩니다.
+                                혹은 settteamkr 이쪽으로 친구 추가 후 연락 주시면 빠른 상담 도와드리겠습니다!
+                                롤 듀오는 업계 최고 11년 무사고 세트팀에서!
+                            </p>
+                            <p class="date">2026년 1월 21일</p>
+                        </div>
+                    </div>
+
+                    <!-- Notice Item 3 -->
+                    <div class="notice-card-page">
+                        <div class="notice-img-wrap">
+                            <img src="assets/thumb3.png" alt="Notice">
+                        </div>
+                        <div class="notice-content">
+                            <div class="notice-tags">
+                                <span class="tag">이벤트</span>
+                                <span class="tag">할인</span>
+                            </div>
+                            <h3>3월 봄맞이 롤 대리 파격 할인 진행!</h3>
+                            <p class="notice-excerpt">
+                                봄맞이 시즌 할인 이벤트가 진행됩니다. 전 구간 10% 할인된 가격으로 만나보세요.
+                            </p>
+                            <p class="date">2024년 3월 04일</p>
+                        </div>
+                    </div>
+
+                    <!-- Placeholder Items to fullfil grid if needed, leaving at 3 based on image request -->
+
+                </div>
+            </div>
+
+            <!-- Right Column: Sidebar -->
+            <aside class="notice-sidebar">
+                <div class="sidebar-box">
+                    <p class="sidebar-desc">
+                        새로운 소식을 가장 빠르게 전하는 공지사항입니다.<br><br>
+                        시즌 일정, 시즌 패스 일정, 세트팀 이벤트 등 다양한 정보를 받으실 수 있습니다.
+                    </p>
+
+                    <div class="sidebar-filters margin-top">
+                        <label class="radio-container">
+                            All NOTICE
+                            <input type="radio" checked="checked" name="category">
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="radio-container">
+                            공지사항 (9)
+                            <input type="radio" name="category">
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="radio-container">
+                            이벤트 (2)
+                            <input type="radio" name="category">
+                            <span class="checkmark"></span>
+                        </label>
+                    </div>
+
+                    <div class="search-box margin-top">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" placeholder="Search">
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">sett<span class="text-red">TEAM</span></div>
+                <div class="footer-links-row">
+                    <a href="index.html#lecturers">강사라인업</a>
+                    <a href="prices.html">가격표</a>
+                    <a href="index.html#certifications">작업인증</a>
+                    <a href="index.html#reviews">작업후기</a>
+                    <a href="notices.html">공지사항</a>
+                    <a href="index.html#contact">문의하기</a>
+                </div>
+                <p class="copyright">© 2026 sett TEAM. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Kakao Button -->
+    <a href="index.html#contact" class="floating-kakao" title="카카오톡 상담하기">
+        <i class="fa-solid fa-comments"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
